@@ -1,0 +1,23 @@
+.boxs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap :10px;
+    
+    flex-wrap: wrap;
+}
+.play{
+    position: relative;
+    top: 14rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.box {
+    width: 200px;
+    height: 200px;
+    border: 3px solid black;
+    background-color: skyblue;
+}
